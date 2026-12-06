@@ -1,5 +1,7 @@
 # SUBY Backend 🍽️
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="SUBY Backend banner"/></p>
+
 > A **Node.js + Express + MongoDB** REST backend for a vendor marketplace: vendors register, create firms (restaurants / shops) and manage their products.
 
 ![Node](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white)
